@@ -15,6 +15,7 @@ public class RegisterRequest {
     @Size(min = 6,message = "Password must atleast have 6 character")
     private String password;
 
+    private String keycloakId;
     private String firstName;
     private String lastName;
 }
